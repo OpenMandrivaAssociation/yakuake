@@ -4,10 +4,10 @@
 Summary:	Very powerful Quake style Konsole
 Name:		yakuake
 Version:	26.08.3
-Release:	%{?git:0.%{git}.}1
+Release:	%{?git:0.%{git}.}2
 License:	GPLv2+
 Group:		Graphical desktop/KDE
-Url:		https://www.kde-apps.org/content/show.php?content=29163
+Url:		https://apps.kde.org/yakuake/
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/utilities/yakuake/-/archive/%{gitbranch}/yakuake-%{gitbranchd}.tar.bz2#/yakuake-%{git}.tar.bz2
 %else
