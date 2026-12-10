@@ -3,8 +3,8 @@
 %define gitbranchd %(echo %{gitbranch} |sed -e "s,/,-,g")
 Summary:	Very powerful Quake style Konsole
 Name:		yakuake
-Version:	26.08.3
-Release:	%{?git:0.%{git}.}2
+Version:	26.12.0
+Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
 Url:		https://apps.kde.org/yakuake/
