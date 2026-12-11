@@ -63,4 +63,5 @@ Yakuake is a Quake-style terminal emulator based on KDE Konsole technology.
 %{_datadir}/knotifications6/yakuake.notifyrc
 %{_datadir}/yakuake/skins
 %{_datadir}/dbus-1/services/org.kde.yakuake.service
+%{_datadir}/config.kcfg/yakuake.kcfg
 %{_datadir}/knsrcfiles/yakuake.knsrc
